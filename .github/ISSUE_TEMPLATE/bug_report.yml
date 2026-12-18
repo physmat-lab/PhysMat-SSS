@@ -1,0 +1,27 @@
+name: Bug Report / Real-Photo Failure Case
+description: Report a bug or share a real-world failure case to help guide future model iterations.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Concise description of the issue or unexpected material decomposition result.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, PyTorch version, GPU or CPU mode.
+      placeholder: "e.g., Windows 11 / Ubuntu 22.04, Python 3.11, PyTorch 2.4, CPU"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction (Plain Text / Standard Image Only)
+      description: CLI command or minimal Python snippet. Please attach only standard PNG/JPG images (no archives, executables, or .blend files).
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physmat-sss"
+version = "0.3.1"
+description = "Lightweight 5-Channel PBR + Subsurface Scattering Thickness (u) Material Estimator"
+readme = "README.md"
+requires-python = ">=3.10"
+license-files = ["LICENSE", "COMMERCIAL_LICENSE.md", "NOTICE"]
+authors = [{ name = "PhysMat-SSS Authors" }]
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+moge = ["moge>=2.0.0"]
+
+[project.scripts]
+physmat-extract = "physmat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["physmat*"]

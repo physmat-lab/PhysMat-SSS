@@ -1,0 +1,6 @@
+# Zero C++ / CUDA compilation required! No nvdiffrast, no NVIDIA Apex, no Transformer Engine!
+torch>=2.1.0
+numpy>=1.24.0
+pillow>=10.0.0
+# Optional (recommended for open-world arbitrary photos):
+# pip install git+https://github.com/microsoft/MoGe.git

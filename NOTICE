@@ -1,0 +1,11 @@
+PhysMat-SSS
+Copyright (c) 2026 PhysMat-SSS Authors. All Rights Reserved.
+
+This software is dual-licensed under the PhysMat-SSS Dual License Agreement (see LICENSE and COMMERCIAL_LICENSE.md).
+
+Third-Party Open-Source Components & Optional Dependencies:
+1. PyTorch (BSD-3-Clause License) - https://github.com/pytorch/pytorch
+2. Microsoft MoGe / MoGe-2 (MIT License, optional geometry frontend downloaded separately by the user at runtime) - https://github.com/microsoft/MoGe
+3. Pillow (HPND License) & NumPy (BSD-3-Clause License)
+
+No third-party dataset images, 3D meshes, or proprietary rendering kernels are redistributed in this repository.
