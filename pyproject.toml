@@ -18,9 +18,23 @@ dependencies = [
 
 [project.optional-dependencies]
 moge = ["moge>=2.0.0"]
+hub = ["huggingface_hub>=0.24.0"]
+
+[project.urls]
+Homepage = "https://physmatlab.com"
+Repository = "https://github.com/physmat-lab/PhysMat-SSS"
+Documentation = "https://physmatlab.com/docs.html"
+ModelHub = "https://huggingface.co/fanmo2004222/PhysMat-SSS"
+Dataset = "https://github.com/physmat-lab/physmat-4modality-50k-dataset"
+Issues = "https://github.com/physmat-lab/PhysMat-SSS/issues"
 
 [project.scripts]
 physmat-extract = "physmat.cli:main"
+
+[tool.comfy]
+PublisherId = "physmat-lab"
+DisplayName = "PhysMat-SSS 5-Channel PBR+SSS Extractor"
+Icon = "https://raw.githubusercontent.com/physmat-lab/PhysMat-SSS/main/assets/evaluation_summary.png"
 
 [tool.setuptools.packages.find]
 include = ["physmat*"]
